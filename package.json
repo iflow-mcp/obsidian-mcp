@@ -1,9 +1,12 @@
 {
-  "name": "obsidian-mcp",
+  "name": "@iflow-mcp/obsidian-mcp",
   "version": "1.0.0",
   "description": "MCP server for direct Obsidian vault access",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "obsidian-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc && node dist/index.js",
