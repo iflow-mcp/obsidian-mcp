@@ -1,6 +1,6 @@
 {
   "name": "@iflow-mcp/obsidian-mcp",
-  "version": "1.7.3",
+  "version": "1.7.4",
   "description": "MCP server for direct Obsidian vault access",
   "main": "dist/index.js",
   "type": "module",
